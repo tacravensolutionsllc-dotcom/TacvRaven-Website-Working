@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-02T06:42:17.258462",
-  "count": 66,
+  "generated": "2026-12-04T06:57:04.527888",
+  "count": 67,
   "posts": [
+    {
+      "title": "Security Job Market: December 2026 Update",
+      "excerpt": "Latest hiring trends, salary data, and what's changed.",
+      "date": "2026-12-04",
+      "category": "Salaries",
+      "category_slug": "salaries",
+      "category_css": "sal",
+      "tags": [
+        "Salaries",
+        "Cybersecurity",
+        "Career",
+        "Critical Infrastructure",
+        "critical",
+        "infrastructure"
+      ],
+      "filepath": "posts/2026/12/security-job-market-december-2026-update.html",
+      "slug": "security-job-market-december-2026-update",
+      "read_time": 12,
+      "featured": true
+    },
     {
       "title": "How to Break Into Cybersecurity Without a Degree",
       "excerpt": "You don't need a CS degree. Here's the realistic path.",
@@ -18,7 +38,7 @@
       "filepath": "posts/2026/12/how-to-break-into-cybersecurity-without-a-degree.html",
       "slug": "how-to-break-into-cybersecurity-without-a-degree",
       "read_time": 13,
-      "featured": true
+      "featured": false
     },
     {
       "title": "Ai Skills Are in Demand\u2014Here's Why",
