@@ -1,7 +1,26 @@
 {
-  "generated": "2026-12-31T17:02:40.028915",
-  "count": 67,
+  "generated": "2027-01-01T17:13:28.060788",
+  "count": 68,
   "posts": [
+    {
+      "title": "Ot Skills Are in Demand\u2014Here's Why",
+      "excerpt": "Employers are actively seeking OT expertise. How to get it.",
+      "date": "2027-01-01",
+      "category": "Skills",
+      "category_slug": "skills",
+      "category_css": "sk",
+      "tags": [
+        "Skills",
+        "Cybersecurity",
+        "Career",
+        "Ot",
+        "OT"
+      ],
+      "filepath": "posts/2027/01/ot-skills-are-in-demandheres-why.html",
+      "slug": "ot-skills-are-in-demandheres-why",
+      "read_time": 12,
+      "featured": true
+    },
     {
       "title": "Security Job Market: December 2026 Update",
       "excerpt": "Latest hiring trends, salary data, and what's changed.",
@@ -19,7 +38,7 @@
       "filepath": "posts/2026/12/security-job-market-december-2026-update.html",
       "slug": "security-job-market-december-2026-update",
       "read_time": 12,
-      "featured": true
+      "featured": false
     },
     {
       "title": "How to Break Into Cybersecurity Without a Degree",
